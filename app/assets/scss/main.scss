@@ -1,0 +1,37 @@
+@use "variables" as *;
+@use 'form' as *;
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Lato', sans-serif;
+}
+
+main {
+  padding: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+.center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mt-2 {
+  margin-top: 20px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
